@@ -1,7 +1,5 @@
 Welcome to the endstat wiki!
 
-Here you will find information for each main feature.
-
 # Setup for local deployment
 1. Clone the repository
 2. Move into the directory `cd endstat`
