@@ -14,5 +14,5 @@ Here you will find information for each main feature.
 ### For Flask only
 8. `flask run`
 
-## For Docker
+### For Docker
 8. `bash start.sh`
