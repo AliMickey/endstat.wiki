@@ -11,7 +11,7 @@ Here you will find information for each main feature.
 6. `export FLASK_APP=endstat`
 7. `flask init-db'
 
-## For Flask only
+### For Flask only
 8. `flask run`
 
 ## For Docker
