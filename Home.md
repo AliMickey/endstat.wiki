@@ -7,7 +7,7 @@ Welcome to the endstat wiki!
 4. Activate the virtual environment, Linux: `source venv/bin/activate`
 5. `pip install -r requirements.txt`
 6. `export FLASK_APP=endstat`
-7. `flask init-db'
+7. Run `flask init-db` to initialise a new database.
 
 ### For Flask only
 8. `flask run`
