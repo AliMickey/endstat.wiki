@@ -14,3 +14,7 @@ Welcome to the endstat wiki!
 
 ### For Docker
 8. `bash start.sh`
+
+# Notes
+In order for website scanning to work, you need an api key from [urlscan.io](https://urlscan.io/docs/api)
+Furthermore, for emails to send, you will need to get a [zoho](https://www.zoho.com) app password and change all domain references to your own.
