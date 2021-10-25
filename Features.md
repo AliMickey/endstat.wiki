@@ -8,7 +8,7 @@ Websites will be checked for open ports on their web servers, "safe" ports such 
 Websites will be run against Google's [Safe Browsing API](https://developers.google.com/safe-browsing) to check for any threats.
 
 # Monitoring
-Websites will be scanned on initial addition, then every 12 hours thereafter.
+Websites will be scanned on initial addition, then every 24 hours thereafter.
 
 # Alerting
 Users will be sent notifications via enabled agents (Email & Discord for now) for dangerous website status changes. This can include a dangerous port being opened or a certificate nearing expiry.
