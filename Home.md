@@ -1,5 +1,7 @@
 Welcome to the endstat wiki!
 
+https://endstat.com
+
 # Setup for local deployment
 1. Clone the repository
 2. Move into the directory `cd endstat`
